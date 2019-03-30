@@ -5,12 +5,33 @@
   
 ## Installation
 
-- install from pip
+### from PyPI
+`TODO`
+
+### from GitHub
+
+- Clone this repo:
 ```bash
-$ pip install rdltr
+$ git clone https://github.com/SamR1/rdltr.git
+$ cd rdltr
+```
+- Update **Makefile.config** file if needed 
+
+- Install Python virtualenv and related packages and initialize the database:
+```bash
+$ make install
+$ make upgrade-db
 ```
 
-- if needed, the default configuration can be changed by initializing environment variables:
+- Start the server:
+```bash
+$ make run
+```
+Open http://localhost:5000
+
+### Configuration
+
+The following environment variables are used:
 
 | variable         | description                           | app default value               |
 |------------------|---------------------------------------|---------------------------------|
@@ -20,13 +41,3 @@ $ pip install rdltr
 | `RDLTR_HOST`     | host used by gunicorn                 | localhost                       |
 | `RDLTR_PORT`     | posrt used by gunicorn                | 5000                            |
 | `RDLTR_WORKERS`  | number of workers spawned by gunicorn | [calculated](http://docs.gunicorn.org/en/stable/custom.html) |
-
-- initialize the database 
-```bash
-$ rdltr_db
-```
-
-- run the application
-```bash
-$ rdltr
-```
