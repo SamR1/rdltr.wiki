@@ -53,5 +53,5 @@ $ make upgrade-db
 ```
 
 - Start the server:
-  - to use front-end server: `make serve` and open http://localhost:8080
+  - to use with the front-end server: `make serve` and open http://localhost:8080/static
   - to only use build source: `make run` and open http://localhost:5000
