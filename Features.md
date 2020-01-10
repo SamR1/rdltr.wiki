@@ -2,6 +2,9 @@
 
 ## Features
 - add article from an URL: **rdltr** get only article content (server-side scraping).
+
+![application screenshot](https://raw.githubusercontent.com/SamR1/rdltr/master/docs/screenshot-add.png)
+
 - articles can be marked as **read**.
 - articles can be marked as **favorite**.
 - articles can be organized into categories and tagged (**categories** and **tags** can be modified in **Settings**). If the category is not specified, the article is added in the default category.
@@ -19,4 +22,5 @@ The share link will be available in the feed item:
 
 ## Web Extension
 - A Firefox Add-on is available. It allows to add content from browser side.
+
 ![popup screenshot](https://raw.githubusercontent.com/SamR1/rdltr-addon/master/misc/popup.png)
