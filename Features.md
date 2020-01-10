@@ -23,6 +23,6 @@ The share link will be available in the feed item:
 - the registration of new users can be disabled with the environment variable `RDLTR_ALLOW_REGISTRATION` initialized to `false`.
 
 ## Web Extension
-- A Firefox Add-on is available. It allows to add content from browser side.
+- A [Firefox add-on](https://addons.mozilla.org/en-US/firefox/addon/rdltr/) is available. It allows to add content from browser side.
 
 ![popup screenshot](https://raw.githubusercontent.com/SamR1/rdltr-addon/master/misc/popup.png)
