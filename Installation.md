@@ -26,6 +26,7 @@ If needed, the default configuration can be overridden:
 | `RDLTR_HOST`       | host used by gunicorn                 | localhost                                     |
 | `RDLTR_PORT`       | port used by gunicorn                 | 5000                                          |
 | `RDLTR_WORKERS`    | number of workers spawned by gunicorn | [calculated](http://docs.gunicorn.org/en/stable/custom.html) |
+| `RDLTR_ALLOW_REGISTRATION` | is users registration allowed ? | true                                        |
 
 - initialize the database
 ```bash
