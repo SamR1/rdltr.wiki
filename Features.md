@@ -20,6 +20,8 @@ To add **rdtlr** share link, select "**wallabag v2**" and enter **rdltr** URL:
 The share link will be available in the feed item:  
 ![image](https://user-images.githubusercontent.com/3525167/71444847-d97e8c80-2714-11ea-855f-98769713846e.png)
 
+- the registration of new users can be disabled with the environment variable `RDLTR_ALLOW_REGISTRATION` initialized to `false`.
+
 ## Web Extension
 - A Firefox Add-on is available. It allows to add content from browser side.
 
