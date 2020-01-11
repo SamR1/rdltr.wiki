@@ -1,4 +1,3 @@
 Welcome to the rdltr wiki!
 
-* [[Features]]
-* [[Installation]]
+documentation moved to GitHub pages: https://samr1.github.io/rdltr
