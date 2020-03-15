@@ -1,1 +1,1 @@
-documentation moved to GitHub pages: https://samr1.github.io/rdltr
+documentation moved to GitHub pages: https://samr1.github.io/python-twootfeed
